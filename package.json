@@ -1,0 +1,30 @@
+{
+  "name": "commit-gene",
+  "version": "1.0.8",
+  "main": "index.js",
+  "bin": {
+    "commit-gene": "./index.js"
+  },
+  "keywords": [
+    "git",
+    "commit",
+    "ai",
+    "ollama",
+    "mistral",
+    "cli"
+  ],
+  "author": "Yasser Alnajjar <yasseralnajjar72@gmail.com>",
+  "license": "ISC",
+  "description": "AI-powered CLI tool to generate commit messages based on Git diffs",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^14.0.0",
+    "dotenv": "^17.2.1",
+    "inquirer": "^8.2.7",
+    "openai": "^5.12.2",
+    "simple-git": "^3.28.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
